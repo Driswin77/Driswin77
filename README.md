@@ -4,10 +4,13 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/driswin-kumar-k-13a829300"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:driswin77@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Driswin77"><img src="https://img.shields.io/badge/GitHub-Follow-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=Driswin77&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile views" />
+<a href="https://www.linkedin.com/in/driswin-kumar-k-13a829300"><img src="./assets/b-linkedin.svg" width="31%" alt="LinkedIn" /></a>
+<a href="mailto:driswin77@gmail.com"><img src="./assets/b-email.svg" width="31%" alt="Email" /></a>
+<a href="https://github.com/Driswin77"><img src="./assets/b-github.svg" width="31%" alt="GitHub" /></a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Driswin77&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views" />
 
 </div>
 
