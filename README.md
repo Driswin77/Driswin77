@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Driswin77&label=%F0%9F%91%80%20PROFILE%20VIEWS&color=7C3AED&style=for-the-badge&abbreviated=true" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Driswin77&label=Profile%20views&color=4F46E5&style=flat" alt="Profile views" />
 
 </div>
 
