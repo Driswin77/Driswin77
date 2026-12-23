@@ -41,6 +41,8 @@ I'm a **Computer Science Engineering (B.Tech) student** from Kerala who builds f
 
 <img src="https://raw.githubusercontent.com/Driswin77/Driswin77/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Driswin77&theme=react-dark&hide_border=true&bg_color=070B18&color=A78BFA&line=8B5CF6&point=22D3EE&area=true" width="100%" alt="Contribution graph" />
+
 </div>
 
 <br>
